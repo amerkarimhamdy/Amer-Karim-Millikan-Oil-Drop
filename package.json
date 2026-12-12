@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-millikan-oil-drop",
+  "version": "1.0.0",
+  "description": "The radius of an oil drop from its terminal velocity, the charge on it from the balancing voltage, and the quantisation of charge - an Arabic physics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "millikan", "oil drop", "elementary charge", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
